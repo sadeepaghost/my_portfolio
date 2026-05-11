@@ -319,6 +319,7 @@ nav{
   content:'';position:absolute;inset:0;
   background:linear-gradient(135deg,rgba(0,212,255,0.03),transparent 60%);
   opacity:0;transition:opacity 0.25s;
+  pointer-events:none;
 }
 .project-card:hover{border-color:var(--border2);transform:translateY(-3px);box-shadow:0 16px 48px rgba(0,0,0,0.3);}
 .project-card:hover::before{opacity:1;}
@@ -751,6 +752,23 @@ footer{
     <h2 class="section-heading reveal">Things I've Built</h2>
     <p class="section-sub reveal">A mix of mobile apps, CLI tools, and upcoming blockchain projects.</p>
     <div class="projects-grid reveal">
+
+      <div class="project-card">
+        <div class="project-top">
+          <div class="project-icon">🔌</div>
+          <span class="project-type type-mobile">Laravel</span>
+        </div>
+        <div class="project-name">IC Parts Marketplace</div>
+        <p class="project-desc">A professional electronic components marketplace built with the TALL Stack (Tailwind, Alpine.js, Laravel, Livewire) featuring AI-powered part sourcing, real-time search, and automated 24-hour quote workflow.</p>
+        <div class="project-footer">
+          <div class="tech-stack">
+            <span class="tech-pill">Laravel</span>
+            <span class="tech-pill">Livewire</span>
+            <span class="tech-pill">Tailwind CSS</span>
+          </div>
+          <a href="https://github.com/sadeepaghost/IC-Marketplace-" target="_blank" class="project-link">GitHub ↗</a>
+        </div>
+      </div>
 
       <div class="project-card">
         <div class="project-top">
